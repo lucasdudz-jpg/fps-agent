@@ -1,0 +1,43 @@
+{
+  "id": "r6siege",
+  "name": "Tom Clancy's Rainbow Six Siege X",
+  "processes": ["RainbowSix.exe", "RainbowSix_BE.exe", "RainbowSix_Vulkan.exe"],
+  "capture_process": "RainbowSix.exe",
+  "discovery": {
+    "steam_appid": "359550",
+    "ubisoft_install_ids": ["635", "4865"],
+    "uninstall_name_regex": "Rainbow Six Siege"
+  },
+  "settings": {
+    "root": "{Documents}\\My Games\\Rainbow Six - Siege",
+    "file": "GameSettings.ini",
+    "selection": "most_recently_modified_profile_folder"
+  },
+  "benchmark": {
+    "results_dir": "{Documents}\\My Games\\Rainbow Six - Siege\\Benchmark",
+    "results_glob": "Benchmark-*.ini",
+    "how_to_start": "Menu principal → Opções → Gráficos → Executar benchmark",
+    "render_s": 71,
+    "loading_s": 3.5
+  },
+  "anticheat": {
+    "systems": ["BattlEye", "R6 ShieldGuard (Ubisoft)", "Shieldguard Secure Platform (Legend Division: Secure Boot + Integridade de Memória/HVCI + TPM 2.0)"],
+    "blocking_processes": ["RainbowSix.exe", "RainbowSix_BE.exe", "RainbowSixHelper.exe", "RainbowSix_Vulkan.exe", "BEService.exe", "BEService_x64.exe", "sen_service.exe", "sen_launcher.exe", "EasyAntiCheat.exe", "EasyAntiCheat_EOS.exe"],
+    "blocking_services": ["BEService", "sen_service", "EasyAntiCheat_EOS"],
+    "warning_processes": ["upc.exe", "UbisoftConnect.exe", "UplayWebCore.exe"]
+  },
+  "collectors_allowed_while_running": {
+    "presentmon": "ETW do Windows, fora do processo do jogo, sem overlay",
+    "nvidia-smi": "NVML oficial da NVIDIA (1 consulta/s)",
+    "wmi-perf": "contadores nativos do Windows via WMI (1 consulta/s)"
+  },
+  "collectors_game_closed_only": ["HWiNFO", "NVIDIA App (servidor local de agentes)"],
+  "forbidden": ["injeção de DLL", "overlays de terceiros (RTSS/Afterburner) pelo agente", "leitura/escrita de memória do jogo", "alterar prioridade/afinidade do processo do jogo", "nvidiaProfileInspector com o jogo aberto", "macros ou manipulação de entrada (detectadas pela Ubisoft desde o Y11)", "desativar Secure Boot/TPM/Integridade de Memória (HVCI)/VBS"],
+  "knowledge": "knowledge/r6siege.md",
+  "official_refs": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/splitfire",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/7czNpwEkWYwtxFclCtso1F/player-protection-in-year-11",
+    "https://www.battleye.com/support/faq/"
+  ],
+  "last_reviewed": "2026-11-28"
+}

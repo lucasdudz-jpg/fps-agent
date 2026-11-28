@@ -1,0 +1,6 @@
+# Nunca versionar dados de usuário nem binários de terceiros (baixados e verificados pelo setup)
+__pycache__/
+*.pyc
+plugins/fps-agent/tools/bin/*.exe
+results/
+*.fpsagent.tmp

@@ -1,0 +1,814 @@
+{
+  "meta": {
+    "ferramenta": "FPS Agent Get-Inventory 2.0",
+    "versao_schema": 2,
+    "gerado": "2026-11-28T18:28:14.5225598-03:00",
+    "elevado": false,
+    "jogo_aberto": false,
+    "jogo_ou_anticheat_ativo": false,
+    "computador_hash": "000000000000",
+    "duracao_s": 6.7,
+    "nota_fixture": "Inventário real do PC de referência, ANONIMIZADO: usuário, perfil Ubisoft, hashes e lista de programas reduzida. boost/nvidia_app com valores deste PC lidos com o jogo fechado."
+  },
+  "os": {
+    "nome": "Microsoft Windows 11 Pro",
+    "versao": "24H2",
+    "build": 26100,
+    "ubr": 9711,
+    "idioma": "en-US",
+    "ultimo_boot": "2026-11-28T12:19:13.6644080-03:00",
+    "reinicio_pendente": false
+  },
+  "equipamento": {
+    "fabricante": "ASUS",
+    "modelo": "System Product Name",
+    "chassis": [
+      3
+    ],
+    "notebook": false,
+    "bateria": {
+      "presente": false
+    }
+  },
+  "placa": {
+    "fabricante": "ASUSTeK COMPUTER INC.",
+    "modelo": "TUF GAMING X670E-PLUS",
+    "bios": "4005",
+    "bios_data": "2026-09-17",
+    "bios_idade_meses": 2.4
+  },
+  "cpu": {
+    "nome": "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "fabricante": "AMD",
+    "nucleos": 8,
+    "threads": 16,
+    "clock_base_mhz": 4201,
+    "x3d": true,
+    "x3d_dois_ccds": false,
+    "temperatura": {
+      "status": "nao_verificado",
+      "motivo": "sem sensor nativo confiável; usar HWiNFO com o jogo fechado"
+    }
+  },
+  "boost": {
+    "desempenho_max_pct_do_base": 112,
+    "amostras": [
+      111,
+      112,
+      112
+    ],
+    "boost_ativo_provavel": true,
+    "nota": "100% = clock base. Acima de ~102% sob carga = o processador está usando o boost."
+  },
+  "memoria": {
+    "total_gb": 31.2,
+    "quantidade_modulos": 2,
+    "canais_identificados": 2,
+    "canais_rotulos": [
+      "P0-A",
+      "P0-B"
+    ],
+    "tipo": "DDR5",
+    "modulos": [
+      {
+        "slot": "P0 CHANNEL A DIMM 1",
+        "fabricante": "Kingston",
+        "modelo": "KF560C40-16",
+        "gb": 16,
+        "jedec_mts": 4800,
+        "configurado_mts": 6000
+      },
+      {
+        "slot": "P0 CHANNEL B DIMM 1",
+        "fabricante": "Kingston",
+        "modelo": "KF560C40-16",
+        "gb": 16,
+        "jedec_mts": 4800,
+        "configurado_mts": 6000
+      }
+    ]
+  },
+  "gpus": [
+    {
+      "nome": "NVIDIA GeForce RTX 4070",
+      "fabricante": "NVIDIA",
+      "tipo": "dedicada",
+      "driver": "32.0.16.2140",
+      "driver_data": "2026-11-20",
+      "ligada_a_monitor": true,
+      "resolucao": "1920x1080",
+      "hz_atual": 239,
+      "hz_max": 239
+    },
+    {
+      "nome": "AMD Radeon(TM) Graphics",
+      "fabricante": "AMD",
+      "tipo": "integrada",
+      "driver": "31.0.24002.92",
+      "driver_data": "2024-01-10",
+      "ligada_a_monitor": false,
+      "resolucao": null,
+      "hz_atual": null,
+      "hz_max": null
+    }
+  ],
+  "nvidia": {
+    "presente": true,
+    "name": "NVIDIA GeForce RTX 4070",
+    "driver_version": "621.40",
+    "pcie.link.gen.current": "4",
+    "pcie.link.gen.max": "4",
+    "pcie.link.width.current": "16",
+    "pcie.link.width.max": "16",
+    "temperature.gpu": "61.50",
+    "power.limit": "200.00",
+    "power.default_limit": "200.00",
+    "clocks.max.gr": "3150",
+    "memory.total": "12282",
+    "clocks_event_reasons.active": "0x0000000000000400",
+    "bar1_total_mib": 16384,
+    "nota_bar1": "BAR1 bem maior que 256 MiB = Resizable BAR ligado"
+  },
+  "nvidia_app": {
+    "servidor_agentes": "disponível",
+    "driver_instalado": "621.40",
+    "canal": "GAME_READY",
+    "drivers_recomendados": [],
+    "atualizacao_disponivel": false
+  },
+  "monitores": {
+    "nome": "AW2521HF",
+    "conexao": "DisplayPort"
+  },
+  "energia": {
+    "plano_guid": "6ae81570-17cb-482e-9f23-dbb0f6a819a6",
+    "plano_tipo": "Desempenho máximo (Ultimate)",
+    "plano_texto": "Power Scheme GUID: 6ae81570-17cb-482e-9f23-dbb0f6a819a6  (Ultimate Performance)",
+    "planos": [
+      "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+      "Power Scheme GUID: 6ae81570-17cb-482e-9f23-dbb0f6a819a6  (Ultimate Performance) *",
+      "Power Scheme GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c  (High performance)",
+      "Power Scheme GUID: a1841308-3541-4fab-bc81-f71556f20b4a  (Power saver)"
+    ]
+  },
+  "windows_jogos": {
+    "game_mode": null,
+    "game_dvr_gravacao": 1,
+    "captura_segundo_plano": null,
+    "app_capture": null,
+    "hags": null,
+    "nota": "null = valor ausente (padrão do Windows). HAGS: 2 = ligado, 1 = desligado."
+  },
+  "seguranca": {
+    "vbs_status": 2,
+    "hvci_rodando": true,
+    "secure_boot": 1,
+    "tpm": {
+      "status": "nao_verificado",
+      "motivo": "requer administrador"
+    },
+    "bitlocker_c": {
+      "status": "nao_verificado",
+      "motivo": "requer administrador"
+    },
+    "nota": "Manter Secure Boot, TPM e Integridade de Memória (HVCI): exigidos pela ranqueada do Siege (Legend Division)."
+  },
+  "armazenamento": {
+    "discos": [
+      {
+        "id": "2",
+        "nome": "XPG SPECTRIX S40G",
+        "tipo": "SSD",
+        "bus": "NVMe",
+        "gb": 954,
+        "saude": "Healthy"
+      },
+      {
+        "id": "1",
+        "nome": "Netac NVMe SSD 1TB",
+        "tipo": "SSD",
+        "bus": "NVMe",
+        "gb": 932,
+        "saude": "Healthy"
+      },
+      {
+        "id": "0",
+        "nome": "KINGSTON SA400S37480G",
+        "tipo": "SSD",
+        "bus": "SATA",
+        "gb": 447,
+        "saude": "Healthy"
+      }
+    ],
+    "volumes": [
+      {
+        "letra": "C",
+        "disco": "1",
+        "gb": 931,
+        "livre_gb": 153
+      },
+      {
+        "letra": "S",
+        "disco": "0",
+        "gb": 447,
+        "livre_gb": 356
+      },
+      {
+        "letra": "N",
+        "disco": "2",
+        "gb": 954,
+        "livre_gb": 165
+      }
+    ]
+  },
+  "drivers_plataforma": {
+    "amd_chipset": "8.09.28.1124",
+    "amd_3dvcache_servico": {
+      "estado": "Stopped",
+      "inicio": "Auto"
+    }
+  },
+  "inicializacao": [
+    {
+      "nome": "Steam",
+      "escopo": "HKCU",
+      "ativo": false
+    },
+    {
+      "nome": "EpicGamesLauncher",
+      "escopo": "HKCU",
+      "ativo": false
+    },
+    {
+      "nome": "Overwolf",
+      "escopo": "HKCU",
+      "ativo": false
+    },
+    {
+      "nome": "RiotClient",
+      "escopo": "HKCU",
+      "ativo": false
+    },
+    {
+      "nome": "utweb",
+      "escopo": "HKCU",
+      "ativo": false
+    },
+    {
+      "nome": "LGHUB",
+      "escopo": "HKCU",
+      "ativo": true
+    },
+    {
+      "nome": "stats.cc",
+      "escopo": "HKCU",
+      "ativo": false
+    },
+    {
+      "nome": "EADM",
+      "escopo": "HKCU",
+      "ativo": false
+    },
+    {
+      "nome": "RazerAppEngine",
+      "escopo": "HKCU",
+      "ativo": true
+    },
+    {
+      "nome": "SecurityHealth",
+      "escopo": "HKLM",
+      "ativo": false
+    },
+    {
+      "nome": "StartupDelayer",
+      "escopo": "HKLM",
+      "ativo": true
+    },
+    {
+      "nome": "Riot Vanguard",
+      "escopo": "HKLM",
+      "ativo": false
+    },
+    {
+      "nome": "Lightshot",
+      "escopo": "HKLM32",
+      "ativo": false
+    },
+    {
+      "nome": "NetTime",
+      "escopo": "HKLM32",
+      "ativo": false
+    }
+  ],
+  "servicos_terceiros": [
+    {
+      "nome": "asus",
+      "exibicao": "Serviço do ASUS Update (asus)",
+      "estado": "Stopped",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "AsusCertService",
+      "exibicao": "Asus Certificate Service",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "BEService",
+      "exibicao": "BattlEye Service",
+      "estado": "Running",
+      "inicio": "Manual"
+    },
+    {
+      "nome": "ClickToRunSvc",
+      "exibicao": "Microsoft Office Click-to-Run Service",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "edgeupdate",
+      "exibicao": "Microsoft Edge Update Service (edgeupdate)",
+      "estado": "Stopped",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "GameInputRedistService",
+      "exibicao": "GameInput Redist Service",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "GameSDK Service",
+      "exibicao": "GameSDK Service",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "GamingServices",
+      "exibicao": "Gaming Services",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "GamingServicesNet",
+      "exibicao": "Gaming Services",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "HapticService",
+      "exibicao": "Haptic Service",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "LGHUBUpdaterService",
+      "exibicao": "LGHUB Updater Service",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "LogiFacecamService",
+      "exibicao": "Logi Facecam Service",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "McAfee WebAdvisor",
+      "exibicao": "McAfee WebAdvisor",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "MDCoreSvc",
+      "exibicao": "Microsoft Defender Core Service",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "NetTimeSvc",
+      "exibicao": "NetTime",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "NvContainerLocalSystem",
+      "exibicao": "NVIDIA LocalSystem Container",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "Razer Chroma SDK Diagnostic Service",
+      "exibicao": "Razer Chroma SDK Diagnostic Service",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "Razer Chroma SDK Server",
+      "exibicao": "Razer Chroma SDK Server",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "Razer Chroma SDK Service",
+      "exibicao": "Razer Chroma SDK Service",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "Razer Elevation Service",
+      "exibicao": "Razer Elevation Service",
+      "estado": "Running",
+      "inicio": "Manual"
+    },
+    {
+      "nome": "Razer Game Manager Service 3",
+      "exibicao": "Razer Game Manager Service 3",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "RazerExperienceService",
+      "exibicao": "Razer Experience Service",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "RGS",
+      "exibicao": "Razer Gaming Services Updater",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "sen_service",
+      "exibicao": "Ubisoft Anti-Cheat Service",
+      "estado": "Running",
+      "inicio": "Manual"
+    },
+    {
+      "nome": "Steam Client Service",
+      "exibicao": "Steam Client Service",
+      "estado": "Running",
+      "inicio": "Manual"
+    },
+    {
+      "nome": "WdNisSvc",
+      "exibicao": "Microsoft Defender Antivirus Network Inspection Service",
+      "estado": "Running",
+      "inicio": "Manual"
+    },
+    {
+      "nome": "WinDefend",
+      "exibicao": "Microsoft Defender Antivirus Service",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "WYVRN Service",
+      "exibicao": "WYVRN Service",
+      "estado": "Running",
+      "inicio": "Auto"
+    },
+    {
+      "nome": "XboxService",
+      "exibicao": "XBOX Input Service",
+      "estado": "Running",
+      "inicio": "Auto"
+    }
+  ],
+  "processos": {
+    "quantidade": 250,
+    "nomes": [
+      "LGHUB",
+      "MsMpEng",
+      "NVIDIA Overlay",
+      "RazerAppEngine",
+      "SecurityHealthService",
+      "UplayWebCore",
+      "dwm",
+      "explorer",
+      "lghub_agent",
+      "nvcontainer",
+      "steam",
+      "svchost",
+      "upc"
+    ],
+    "top_memoria": [
+      {
+        "nome": "explorer",
+        "instancias": 1,
+        "mb": 100
+      },
+      {
+        "nome": "steam",
+        "instancias": 1,
+        "mb": 100
+      },
+      {
+        "nome": "nvcontainer",
+        "instancias": 1,
+        "mb": 100
+      }
+    ]
+  },
+  "software": [
+    {
+      "nome": "Armoury Crate Service",
+      "versao": "6.7.6.0"
+    },
+    {
+      "nome": "ASUS AURA Extension Card HAL",
+      "versao": "1.1.0.20"
+    },
+    {
+      "nome": "ASUS AURA Motherboard HAL",
+      "versao": "1.5.0.2"
+    },
+    {
+      "nome": "ASUS AURA VGA Component",
+      "versao": "0.0.7.0"
+    },
+    {
+      "nome": "AURA DRAM Component",
+      "versao": "1.1.27"
+    },
+    {
+      "nome": "Gamers Club Anti-Cheat",
+      "versao": "4.9.11"
+    },
+    {
+      "nome": "GeoGuessr Steam Edition",
+      "versao": null
+    },
+    {
+      "nome": "HWiNFO® 64",
+      "versao": "8.10"
+    },
+    {
+      "nome": "Kingston AURA DRAM Component",
+      "versao": "1.1.36"
+    },
+    {
+      "nome": "Logitech G HUB",
+      "versao": "2026.7.1011216"
+    },
+    {
+      "nome": "NVIDIA App 11.0.9.585",
+      "versao": "11.0.9.585"
+    },
+    {
+      "nome": "NVIDIA App driver settings",
+      "versao": "1.0"
+    },
+    {
+      "nome": "NVIDIA FrameView SDK 1.9.12728.38614306",
+      "versao": "1.9.12728.38614306"
+    },
+    {
+      "nome": "Overwolf",
+      "versao": "0.317.0.19"
+    },
+    {
+      "nome": "Patriot Viper DRAM RGB",
+      "versao": "1.0.9.8"
+    },
+    {
+      "nome": "Patriot Viper M2 SSD RGB",
+      "versao": "1.1.0.3"
+    },
+    {
+      "nome": "Razer Chroma",
+      "versao": "4.0.896"
+    },
+    {
+      "nome": "Razer Synapse",
+      "versao": "4.0.896"
+    },
+    {
+      "nome": "Riot Client ",
+      "versao": null
+    },
+    {
+      "nome": "Riot Vanguard",
+      "versao": null
+    },
+    {
+      "nome": "Steam",
+      "versao": "2.10.91.91"
+    },
+    {
+      "nome": "Tom Clancy's Rainbow Six Siege",
+      "versao": null
+    },
+    {
+      "nome": "Tom Clancy's Rainbow Six Siege TS",
+      "versao": ""
+    },
+    {
+      "nome": "Tom Clancy's Rainbow Six Siege X",
+      "versao": ""
+    },
+    {
+      "nome": "Ubisoft Anti-Cheat",
+      "versao": null
+    },
+    {
+      "nome": "Ubisoft Connect",
+      "versao": "171.1.13197"
+    },
+    {
+      "nome": "WebAdvisor da McAfee",
+      "versao": "4.1.2.134"
+    }
+  ],
+  "jogo": {
+    "id": "r6siege",
+    "nome": "Tom Clancy's Rainbow Six Siege X",
+    "aberto": false,
+    "instalacoes": [
+      {
+        "loja": "Steam",
+        "caminho": "N:\\SteamLibrary\\steamapps\\common\\Tom Clancy's Rainbow Six Siege",
+        "unidade": "N",
+        "exe_versao": "1.0.0.0",
+        "exe_modificado": "2026-11-14"
+      },
+      {
+        "loja": "Ubisoft Connect",
+        "caminho": "C:\\Program Files (x86)\\Ubisoft\\Ubisoft Game Launcher\\games\\Tom Clancy's Rainbow Six Siege X",
+        "unidade": "C",
+        "exe_versao": "1.0.0.0",
+        "exe_modificado": "2025-08-27"
+      },
+      {
+        "loja": "Ubisoft Connect",
+        "caminho": "C:\\Program Files (x86)\\Ubisoft\\Ubisoft Game Launcher\\games\\Tom Clancy's Rainbow Six Siege TS",
+        "unidade": "C",
+        "exe_versao": "1.0.0.0",
+        "exe_modificado": "2025-03-14"
+      }
+    ],
+    "executaveis": [
+      "N:\\SteamLibrary\\steamapps\\common\\Tom Clancy's Rainbow Six Siege\\RainbowSix.exe",
+      "N:\\SteamLibrary\\steamapps\\common\\Tom Clancy's Rainbow Six Siege\\multiexe\\RainbowSix.exe",
+      "C:\\Program Files (x86)\\Ubisoft\\Ubisoft Game Launcher\\games\\Tom Clancy's Rainbow Six Siege X\\RainbowSix.exe",
+      "C:\\Program Files (x86)\\Ubisoft\\Ubisoft Game Launcher\\games\\Tom Clancy's Rainbow Six Siege TS\\RainbowSix.exe",
+      "C:\\Users\\Jogador\\AppData\\Local\\ubisoft\\r6s\\multiexe\\RainbowSix.exe"
+    ],
+    "configuracoes": {
+      "arquivo": "C:\\Users\\Jogador\\Documents\\My Games\\Rainbow Six - Siege\\00000000-0000-0000-0000-000000000000\\GameSettings.ini",
+      "modificado": "2026-11-28T18:26:49.5477222-03:00",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "valores": {
+        "DISPLAY.InitialWindowPositionX": "-1",
+        "DISPLAY.InitialWindowPositionY": "-1",
+        "DISPLAY.Brightness": "64.000000",
+        "DISPLAY.FPSLimit": "0",
+        "DISPLAY.NVReflex": "1",
+        "DISPLAY.NVReflexIndicator": "0",
+        "DISPLAY.Console": "0",
+        "DISPLAY_SETTINGS.Monitor": "0",
+        "DISPLAY_SETTINGS.ResolutionWidth": "1920",
+        "DISPLAY_SETTINGS.ResolutionHeight": "1080",
+        "DISPLAY_SETTINGS.RefreshRate": "239.757004",
+        "DISPLAY_SETTINGS.WindowMode": "0",
+        "DISPLAY_SETTINGS.AspectRatio": "4",
+        "DISPLAY_SETTINGS.VSync": "0",
+        "DISPLAY_SETTINGS.UseLetterbox": "0",
+        "DISPLAY_SETTINGS.DefaultFOV": "90.000000",
+        "DISPLAY_SETTINGS.EnableAMDMultiDraw": "1",
+        "DISPLAY_SETTINGS.EnableIntelMultiDraw": "1",
+        "CUSTOM_QUALITY.AntiAliasing": "1",
+        "CUSTOM_QUALITY.Atmospheric": "-1",
+        "CUSTOM_QUALITY.Geometry": "0",
+        "CUSTOM_QUALITY.Lighting": "0",
+        "CUSTOM_QUALITY.Shadow": "1",
+        "CUSTOM_QUALITY.Sharpness": "10",
+        "CUSTOM_QUALITY.Texture": "0",
+        "CUSTOM_QUALITY.VFX": "0",
+        "CUSTOM_QUALITY.TextureFiltering": "0",
+        "CUSTOM_QUALITY.Reflection": "0",
+        "CUSTOM_QUALITY.AO": "0",
+        "CUSTOM_QUALITY.LensEffects": "0",
+        "CUSTOM_QUALITY.DOF": "0",
+        "CUSTOM_QUALITY.AdaptiveRenderScalingTargetFPS": "0",
+        "CUSTOM_QUALITY.RenderScalingFactor": "5",
+        "CUSTOM_QUALITY.DLSSPerfQual": "2",
+        "CUSTOM_QUALITY.FSR2PerfQual": "2",
+        "CUSTOM_QUALITY.FSRPerfQual": "2",
+        "CUSTOM_QUALITY.TextureStreaming": "0",
+        "CUSTOM_QUALITY.TextureVRAMLimit": "2",
+        "CUSTOM_QUALITY.TemporalUpscalerMode": "0",
+        "CUSTOM_QUALITY.Upscaler": "0",
+        "INPUT.RawInputMouseKeyboard": "1",
+        "INPUT.InvertAxisY": "0",
+        "INPUT.InvertMouseAxisY": "0",
+        "INPUT.Rumble": "1",
+        "INPUT.YawSensitivity": "20",
+        "INPUT.PitchSensitivity": "10",
+        "INPUT.DeadzoneLeftStick": "15",
+        "INPUT.DeadzoneRightStick": "15",
+        "INPUT.DeadzoneTriggerLeft": "25",
+        "INPUT.DeadzoneTriggerRight": "25",
+        "INPUT.DeadzoneSwitchInputStick": "30",
+        "INPUT.ControllerStickRotationCurve": "1",
+        "INPUT.MouseSensitivity": "50",
+        "INPUT.MouseYawSensitivity": "7",
+        "INPUT.MousePitchSensitivity": "7",
+        "INPUT.MouseSensitivityMultiplierUnit": "0.020000",
+        "INPUT.MouseScroll": "1",
+        "INPUT.XFactorAiming": "0.020000",
+        "INPUT.ToggleAim": "0",
+        "INPUT.ToggleAimGamepad": "0",
+        "INPUT.ToggleLean": "1",
+        "INPUT.ToggleSprint": "0",
+        "INPUT.ToggleCrouch": "1",
+        "INPUT.ToggleProne": "0",
+        "INPUT.ToggleWalk": "0",
+        "INPUT.ToggleDroneBoost": "0",
+        "INPUT.ToggleGadgetDeploymentGamepad": "1",
+        "INPUT.ToggleGadgetDeploymentKeyboard": "1",
+        "INPUT.AimDownSights": "50",
+        "INPUT.ADSGamepadUseSpecific": "0",
+        "INPUT.ADSGamepadSensitivityGlobal": "50",
+        "INPUT.ADSGamepadSensitivity1x": "50",
+        "INPUT.ADSGamepadSensitivity1xHalf": "50",
+        "INPUT.ADSGamepadSensitivity2x": "50",
+        "INPUT.ADSGamepadSensitivity2xHalf": "50",
+        "INPUT.ADSGamepadSensitivity3x": "50",
+        "INPUT.ADSGamepadSensitivity4x": "50",
+        "INPUT.ADSGamepadSensitivity5x": "50",
+        "INPUT.ADSGamepadSensitivity12x": "50",
+        "INPUT.ADSGamepadSensitivity8x": "50",
+        "INPUT.ADSGamepadMultiplierUnit": "0.020000",
+        "INPUT.AdvancedGamepadOptions": "0",
+        "INPUT.GamepadHorizontalFullTiltBoostModifier": "20",
+        "INPUT.GamepadVerticalFullTiltBoostModifier": "10",
+        "INPUT.FullTiltBoostRampupDelay": "0.000000",
+        "INPUT.GamepadFullTiltBoostRampupTime": "0.350000",
+        "INPUT.ADSGamepadHorizontalFullTiltBoostModifier": "30",
+        "INPUT.ADSGamepadVerticalFullTiltBoostModifier": "15",
+        "INPUT.ADSFullTiltBoostRampupDelay": "0.250000",
+        "INPUT.ADSGamepadFullTiltBoostRampupTime": "1.000000",
+        "INPUT.OuterDeadzoneRightStick": "15",
+        "INPUT.GamepadLookDampeningTime": "0.000000",
+        "INPUT.AimDownSightsMouse": "50",
+        "INPUT.ADSMouseUseSpecific": "1",
+        "INPUT.ADSMouseSensitivityGlobal": "30",
+        "INPUT.ADSMouseSensitivity1x": "32",
+        "INPUT.ADSMouseSensitivity1xHalf": "50",
+        "INPUT.ADSMouseSensitivity2x": "50",
+        "INPUT.ADSMouseSensitivity2xHalf": "55",
+        "INPUT.ADSMouseSensitivity3x": "50",
+        "INPUT.ADSMouseSensitivity4x": "56",
+        "INPUT.ADSMouseSensitivity5x": "44",
+        "INPUT.ADSMouseSensitivity12x": "57",
+        "INPUT.ADSMouseSensitivity8x": "57",
+        "INPUT.ADSMouseMultiplierUnit": "0.020000",
+        "INPUT.ControlSchemeIndex": "0",
+        "INPUT.ControllerInputDevice": "0"
+      }
+    },
+    "benchmark_jogo": {
+      "pasta": "C:\\Users\\Jogador\\Documents\\My Games\\Rainbow Six - Siege\\Benchmark",
+      "ultimo": "Benchmark-2026.11.27-18.06.54.ini"
+    },
+    "preferencia_gpu": [
+      {
+        "exe": "N:\\SteamLibrary\\steamapps\\common\\Tom Clancy's Rainbow Six Siege\\multiexe\\RainbowSix.exe",
+        "valor": "AppStatus=0;"
+      },
+      {
+        "exe": "N:\\SteamLibrary\\steamapps\\common\\Tom Clancy's Rainbow Six Siege\\RainbowSix.exe",
+        "valor": "AppStatus=0;"
+      },
+      {
+        "exe": "C:\\Users\\Jogador\\AppData\\Local\\ubisoft\\r6s\\multiexe\\RainbowSix.exe",
+        "valor": "AppStatus=4096;"
+      }
+    ],
+    "anticheat_servicos": [
+      {
+        "nome": "BEService",
+        "estado": "Running",
+        "inicio": "Manual"
+      },
+      {
+        "nome": "EasyAntiCheat_EOS",
+        "estado": "Stopped",
+        "inicio": "Manual"
+      },
+      {
+        "nome": "sen_service",
+        "estado": "Running",
+        "inicio": "Manual"
+      }
+    ]
+  },
+  "ferramentas": {
+    "presentmon_ok": false,
+    "python": "3.13.14",
+    "permissao_medicao": true,
+    "pasta_dados": "C:\\Users\\Jogador\\AppData\\Local\\Temp\\fpsagent-fixture"
+  }
+}

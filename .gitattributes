@@ -1,0 +1,6 @@
+# Scripts do Windows PowerShell em CRLF (o BOM UTF-8 é preservado pelo git); o resto em LF.
+*.ps1  text eol=crlf
+*.psm1 text eol=crlf
+*.py   text eol=lf
+*.md   text eol=lf
+*.json text eol=lf

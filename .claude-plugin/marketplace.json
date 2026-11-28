@@ -1,0 +1,12 @@
+{
+  "name": "fps-agent",
+  "owner": { "name": "FPS Agent" },
+  "metadata": { "description": "FPS Agent — otimização de PC para Rainbow Six Siege X no Claude Code (Windows)." },
+  "plugins": [
+    {
+      "name": "fps-agent",
+      "source": "./plugins/fps-agent",
+      "description": "Diagnóstico, benchmark, otimizações reversíveis e relatório de antes/depois para o Rainbow Six Siege X."
+    }
+  ]
+}

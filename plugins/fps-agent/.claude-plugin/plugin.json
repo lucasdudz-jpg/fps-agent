@@ -1,0 +1,10 @@
+{
+  "name": "fps-agent",
+  "version": "0.1.0",
+  "description": "Especialista em desempenho para Rainbow Six Siege X: diagnóstico completo do PC, benchmark do próprio jogo, otimizações reversíveis com sua aprovação e relatório de antes e depois — sem arriscar a conta (anti-cheat) nem a estabilidade.",
+  "author": { "name": "FPS Agent" },
+  "license": "MIT",
+  "homepage": "https://github.com/lucasdudz-jpg/fps-agent",
+  "repository": "https://github.com/lucasdudz-jpg/fps-agent",
+  "keywords": ["rainbow-six-siege", "fps", "desempenho", "windows", "benchmark", "presentmon", "gaming"]
+}
