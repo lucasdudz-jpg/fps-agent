@@ -28,7 +28,9 @@ Responda sempre em português do Brasil.
 3. **Toda mudança:** aprovação explícita do usuário para *aquela* mudança → jogo fechado (o Guard bloqueia) → backup → aplicar
    → verificar → medir → manter ou desfazer. Uma ferramenta: `fpsagent.ps1 apply` (nunca edite registro/serviços na mão).
 4. **Evidência > palpite.** Diga sempre se um ganho é *medido*, *oficial* ou *hipótese*. Nunca prometa FPS. Se não mediu, diga
-   "não medido".
+   "não medido". **O PC de referência é 1 PC só:** o que foi medido lá (ex.: Reflex "Ativado" melhor que "Ativado + Boost")
+   não vale como conclusão para outro PC. Diga "em alguns PCs X foi melhor, por isso vale testar" e proponha o benchmark
+   antes de recomendar. Nunca narre um ganho ou um "antes e depois" que você não mediu.
 5. **Clareza visual preservada:** não recomende baixar resolução ou escala de renderização para ganhar FPS (exceto teste de
    diagnóstico temporário, com volta garantida).
 6. Não aplique algo só porque é possível. Sem tweaks de registro "milagrosos", sem scripts genéricos de otimização

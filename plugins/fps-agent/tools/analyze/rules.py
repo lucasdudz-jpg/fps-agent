@@ -173,12 +173,17 @@ def r_vsync(inv, c):
     v = c["ini"].get("DISPLAY_SETTINGS.VSync")
     if v is None or str(v).strip() in ("0",):
         return None
-    return finding("JOGO-02", "Jogo", "media", "V-Sync está ligado no jogo",
-                   "V-Sync segura os quadros esperando o monitor: aumenta o atraso entre o clique e a tela.",
-                   "Desligar o V-Sync no jogo (o agente altera o arquivo de configuração com o jogo fechado).",
+    # Não dá para saber pelo inventário se o G-SYNC/FreeSync está ligado. Com ele, V-Sync + Reflex é uma combinação
+    # recomendada pela NVIDIA (sem cortes na imagem) — então isto é uma escolha do jogador, não um erro (feedback 2026-12-11).
+    return finding("JOGO-02", "Jogo", "baixa", "V-Sync está ligado no jogo",
+                   "Sem G-SYNC/FreeSync, o V-Sync segura os quadros esperando o monitor e aumenta o atraso. Com G-SYNC/FreeSync "
+                   "ligado, V-Sync + Reflex é uma combinação recomendada pela NVIDIA: imagem sem cortes e atraso baixo.",
+                   "Antes de mudar, pergunte se o monitor está com G-SYNC/FreeSync ligado. Se não estiver: desligar o V-Sync. "
+                   "Se estiver: é escolha do jogador; se ele quiser, compare os dois no benchmark.",
                    "agente", "oficial", {"VSync": v},
-                   mudancas=[ini_change("DISPLAY_SETTINGS.VSync", 0, "Desligar V-Sync (menos atraso de entrada)")],
-                   reverter=f"Restaurar a mudança (volta VSync={v}).", validar="Ler o arquivo de novo: VSync=0.")
+                   mudancas=[ini_change("DISPLAY_SETTINGS.VSync", 0, "Desligar V-Sync (menos atraso de entrada, sem G-SYNC/FreeSync)")],
+                   reverter=f"Restaurar a mudança (volta VSync={v}).", validar="Ler o arquivo de novo: VSync=0.",
+                   confianca="media")
 
 
 def r_reflex(inv, c):
@@ -188,16 +193,21 @@ def r_reflex(inv, c):
     if v == "0":
         return finding("JOGO-03", "Jogo", "media", "NVIDIA Reflex está desligado",
                        "O Reflex reduz o atraso entre o clique e a tela, principalmente quando a placa de vídeo está no limite.",
-                       "Ligar o Reflex (modo 'Ativado'). O agente altera o arquivo com o jogo fechado.",
+                       "Ligar o Reflex (modo 'Ativado'). O agente altera o arquivo com o jogo fechado. Depois, se quiser, "
+                       "testamos 'Ativado' x 'Ativado + Boost' no benchmark.",
                        "agente", "oficial", {"NVReflex": v},
                        mudancas=[ini_change("DISPLAY.NVReflex", 1, "Ligar NVIDIA Reflex (Ativado)")],
                        reverter="Restaurar a mudança (volta NVReflex=0).")
-    if v == "2":
-        return finding("JOGO-03", "Jogo", "baixa", "Reflex está em 'Ativado + Boost'",
-                       "No PC de referência o Boost custou 1,6% de FPS sem ganho de atraso mensurável. Pode ser diferente no seu.",
-                       "Opcional: testar 'Ativado' vs 'Ativado + Boost' no benchmark (2 rodadas cada) e manter o melhor.",
-                       "agente", "medido", {"NVReflex": v},
-                       mudancas=[ini_change("DISPLAY.NVReflex", 1, "Reflex Ativado (sem Boost) para teste A/B")], confianca="media")
+    if v in ("1", "2"):
+        # Não recomendar um modo sem medir NESTE PC: o resultado do PC de referência (Boost −1,6%) é de 1 PC só
+        # (feedback 2026-12-11). Sem mudança proposta: só o teste A/B decide.
+        atual = "Ativado + Boost" if v == "2" else "Ativado"
+        return finding("JOGO-03", "Jogo", "info", f"Reflex em '{atual}': o melhor modo só o benchmark diz",
+                       "'Ativado' e 'Ativado + Boost' rendem diferente de PC para PC. No PC de referência o 'Ativado' deu 1,6% "
+                       "mais FPS que o Boost; em outros PCs pode ser o contrário.",
+                       "Opcional: testar os dois modos no benchmark (aquecimento + 2 rodadas cada) e manter o que medir melhor. "
+                       "Não trocar sem medir.",
+                       "agente", "hipotese", {"NVReflex": v}, confianca="media")
     return None
 
 

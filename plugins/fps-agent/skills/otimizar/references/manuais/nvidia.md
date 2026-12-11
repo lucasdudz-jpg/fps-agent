@@ -68,7 +68,7 @@ Objetivo: deixar as cores mais vivas. É só visual; usa a placa de vídeo, ent�
 ## 5. Modo de baixa latência (Low Latency Mode)
 Objetivo: diminuir o atraso entre clique e tela. No Siege, o **NVIDIA Reflex do jogo** faz isso melhor e **substitui** esta opção.
 
-1. Dentro do jogo (menu de opções de vídeo): **NVIDIA Reflex** → **Ativado** (ou **Ativado + Boost**) — o agente indica qual.
+1. Dentro do jogo (menu de opções de vídeo): **NVIDIA Reflex** → **Ativado** ou **Ativado + Boost**. Qual é melhor muda de PC para PC: o agente testa os dois no benchmark e fica com o que medir melhor.
 2. Painel/App NVIDIA → **Modo de baixa latência**: deixe em **Desligado** (padrão). Com Reflex ligado ele é ignorado.
 
 ⚠️ Cuidados: ligar "Ultra" aqui junto com Reflex não ajuda e confunde a medição.

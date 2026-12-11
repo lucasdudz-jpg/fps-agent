@@ -13,7 +13,7 @@ Windows 11 24H2 · Siege pela Steam · gráficos já em competitivo, tela cheia,
 | 3 | EXPO tinha caído para 4800 após o flash → religado (6000) | — | RAM-01 depois de qualquer BIOS |
 | 4 | Driver de chipset AMD 6.06 → 8.09 | sem efeito medido | Manutenção, não ganho |
 | 5 | Benchmark inicial (benchmark do jogo, alinhado) | ~388 FPS · 1% low ~271 · 0,1% low ~194 · GPU 98–99% | Limite = placa de vídeo |
-| 6 | Reflex Ativado → Ativado + Boost | **−1,6% FPS** (real) → **revertido** | "Opção de desempenho" pode piorar |
+| 6 | Reflex Ativado → Ativado + Boost | **−1,6% FPS** (real) → **revertido** | "Opção de desempenho" pode piorar *neste* PC; em outro, testar A/B antes de recomendar |
 | 7 | Pacote junto: driver NVIDIA 610 → 621, RTX Dynamic Vibrance off (estava ligado), Shader Cache Desativado → Padrão, 5 serviços ASUS desativados | **+1,8% FPS** (390 → 397, p = 0,003); 1% low igual | Ajustes escondidos existem; "tudo junto" impede atribuir |
 | 8 | Raw Input ligado | não muda FPS | Consistência de mira |
 

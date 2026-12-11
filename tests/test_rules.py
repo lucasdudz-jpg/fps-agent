@@ -322,5 +322,35 @@ class ReportVerdict(unittest.TestCase):
             shutil.rmtree(d, ignore_errors=True)
 
 
+class NoHastyConclusions(unittest.TestCase):
+    """Feedback 2026-12-11: o que foi medido no PC de referência não vira recomendação para outro PC sem teste."""
+
+    def _jogo(self, **vals):
+        inv = copy.deepcopy(BASE)
+        inv["jogo"]["configuracoes"]["valores"].update(vals)
+        return rules.evaluate(inv)
+
+    def test_reflex_mode_is_never_changed_without_ab_test(self):
+        for v in ("1", "2"):
+            f = next(x for x in self._jogo(**{"DISPLAY.NVReflex": v})["achados"] if x["id"] == "JOGO-03")
+            self.assertEqual(f["severidade"], "info", v)
+            self.assertEqual(f["mudancas"], [], v)          # nenhum modo imposto
+            self.assertEqual(f["evidencia"], "hipotese", v)
+            self.assertIn("benchmark", f["o_que_fazer"], v)
+
+    def test_reflex_off_still_turns_on(self):
+        f = next(x for x in self._jogo(**{"DISPLAY.NVReflex": "0"})["achados"] if x["id"] == "JOGO-03")
+        self.assertEqual([m["spec"]["Value"] for m in f["mudancas"]], ["1"])
+
+    def test_vsync_asks_about_gsync_first(self):
+        f = next(x for x in self._jogo(**{"DISPLAY_SETTINGS.VSync": "1"})["achados"] if x["id"] == "JOGO-02")
+        self.assertIn("G-SYNC", f["o_que_fazer"])
+        self.assertNotEqual(f["severidade"], "alta")
+
+    def test_reflex_info_does_not_block_verdict(self):
+        r = self._jogo(**{"DISPLAY.NVReflex": "2"})
+        self.assertNotIn("JOGO-03", ids(r, PROBLEMS))
+
+
 if __name__ == "__main__":
     unittest.main()

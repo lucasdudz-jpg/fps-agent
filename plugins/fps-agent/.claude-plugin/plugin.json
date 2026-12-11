@@ -1,6 +1,6 @@
 {
   "name": "fps-agent",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Especialista em desempenho para Rainbow Six Siege X: diagnóstico completo do PC, benchmark do próprio jogo, otimizações reversíveis com sua aprovação e relatório de antes e depois — sem arriscar a conta (anti-cheat) nem a estabilidade.",
   "author": { "name": "FPS Agent" },
   "license": "MIT",

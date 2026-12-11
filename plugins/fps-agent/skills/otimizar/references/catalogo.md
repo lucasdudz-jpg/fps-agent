@@ -18,8 +18,8 @@ de energia, perfil da memória), depois o que é automático, por último BIOS/u
 | RAM-02 | 1 pente = alta (compra). 2+ pentes com rótulo de "mesmo canal" = só conferir o manual (confiança baixa; rótulos variam por fabricante) | alto | consenso | compra / conferir |
 | RAM-03 | < 16 GB | médio (travadinhas) | consenso | compra |
 | ENE-01 | Plano "Economia de energia" | alto | oficial | agente |
-| JOGO-02 | V-Sync ligado | atraso de entrada | oficial (NVIDIA) | agente (.ini) |
-| JOGO-03 | Reflex desligado (NVIDIA) / em Boost | atraso / −1,6% FPS medido com Boost | oficial / **medido** | agente (.ini) |
+| JOGO-02 | V-Sync ligado. Sem G-SYNC/FreeSync = desligar. Com G-SYNC/FreeSync = escolha do jogador (V-Sync + Reflex é recomendado pela NVIDIA) — **pergunte antes** | atraso de entrada | oficial (NVIDIA) | agente (.ini) |
+| JOGO-03 | Reflex desligado (NVIDIA) = ligar. Ligado ("Ativado" ou "+ Boost") = info: o melhor modo varia por PC, **só teste A/B decide** | atraso / incerto | oficial / hipótese | agente (.ini) |
 | JOGO-04 | Raw Input desligado | consistência da mira | consenso | agente (.ini) |
 | JOGO-05 | Limite de FPS do jogo abaixo do monitor; ou limite atrapalhando a medição | médio | consenso | manual |
 | GPU-01 | Driver de vídeo desatualizado | incerto | **medido** (parte do pacote +1,8%) | assistido |
@@ -55,7 +55,7 @@ de energia, perfil da memória), depois o que é automático, por último BIOS/u
 | Debloat / remover apps do Windows / "serviços seguros para desativar" | Risco de quebrar o Windows e atualizações. Só desativamos programas de terceiros que o usuário diz não usar. |
 | Prioridade "Alta" no Gerenciador de Tarefas, afinidade | Mexe no processo do jogo: risco com o anti-cheat, ganho não comprovado. Proibido. |
 | "Executar como administrador" / desativar otimizações de tela cheia | No Siege X (DX12) o modo de exibição já é o mais rápido (medido: "Independent Flip"). Sem ganho. |
-| Reflex "Ativado + Boost" sempre | No PC de referência custou 1,6% de FPS. Só com teste A/B. |
+| Reflex "Ativado + Boost" sempre (ou "Ativado" sempre) | Varia por PC. No PC de referência o Boost custou 1,6% de FPS, mas isso é 1 PC: em outro pode ser o contrário. Só com teste A/B. |
 | Baixar resolução / escala de renderização | Fora da regra de clareza visual. Só como teste de diagnóstico, voltando depois. |
 | Overclock agressivo de GPU/CPU | Fora do escopo da v1 (estabilidade). PBO/Curve Optimizer: só como ideia avançada, com testes de estabilidade, decisão do usuário. |
 

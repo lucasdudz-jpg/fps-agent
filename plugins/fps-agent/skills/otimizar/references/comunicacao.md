@@ -13,6 +13,8 @@ Público: quem joga FPS e quer o PC melhor, **sem** conhecimento técnico. Isto 
 6. Números: arredonde e compare. "De 390 para 397 FPS (+1,8%, medido)". Mostre o nível: **medido** / **oficial** / **hipótese**.
 7. Nunca prometa ganho. Diga a faixa e a incerteza: "pode dar de 0 a 5%; vamos medir".
 8. Seja honesto ao errar: corrija em 1 frase e siga ("Errei antes: X. O certo é Y.").
+8b. Nada de conclusão precipitada. O que funcionou no PC de referência é pista, não regra: "Em alguns PCs o Reflex só
+    'Ativado' rende mais que o Boost; no seu, só medindo. Quer que eu teste os dois?"
 9. Perguntas: só as que mudam a decisão, até 3 por vez, cada uma com a opção recomendada primeiro.
 10. Quantidade de benchmarks: **aquecimento + 2 rodadas** por configuração. O usuário do primeiro teste achou exagero fazer mais.
 11. Não faça o usuário digitar comandos. Ele só aprova, clica no UAC e faz o que é físico ou na BIOS.
@@ -22,7 +24,7 @@ Público: quem joga FPS e quer o PC melhor, **sem** conhecimento técnico. Isto 
 **Pedido de aprovação de lote**
 ```
 Faço agora estas 3 mudanças (todas reversíveis):
-1. Desligar o V-Sync no jogo — menos atraso no clique.
+1. Desligar o V-Sync no jogo (seu monitor está sem G-SYNC/FreeSync) — menos atraso no clique.
 2. Ligar o Modo de Jogo do Windows — prioriza o jogo.
 3. Plano de energia Equilibrado — necessário para o seu processador usar os núcleos certos.
 Antes: feche o Siege. Vai aparecer 1 janela pedindo permissão: clique em **Sim**.

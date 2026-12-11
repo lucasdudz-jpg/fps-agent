@@ -31,7 +31,8 @@ A Ubisoft não documenta o significado dos números do `GameSettings.ini`; só o
 - **API:** só DirectX 12 no Siege X (Vulkan e DX11 removidos). [fonte: imprensa; datas exatas não confirmadas na Ubisoft]
 - **Modo de exibição** em tela cheia: "Hardware Composed: Independent Flip", com tearing permitido, 0% de quadros descartados —
   o caminho mais rápido. "Desativar otimizações de tela cheia" e "executar como admin" não mudam nada. [validado]
-- **Reflex Ativado + Boost:** −1,6% de FPS (p = 0,003) versus Ativado, sem ganho de latência mensurável. [validado em 1 PC]
+- **Reflex Ativado + Boost:** −1,6% de FPS (p = 0,003) versus Ativado, sem ganho de latência mensurável. [validado em 1 PC —
+  **não generalizar**: em outro hardware o Boost pode empatar ou ganhar; recomendar só depois de teste A/B no PC do usuário]
 - **PC Latency (Reflex):** o Siege não expõe esses marcadores para o PresentMon (`--track_pc_latency` sem dados). Latência
   total não é medível por software aqui. [validado]
 - **Benchmark:** ~3,5 s de carregamento com um quadro de transição de 64–168 ms, depois ~71 s renderizando. Rodadas alinhadas
@@ -41,9 +42,11 @@ A Ubisoft não documenta o significado dos números do `GameSettings.ini`; só o
 - **MsCPUBusy do PresentMon com Reflex ligado inclui a espera do Reflex** → não usar como medida da carga real da CPU. [validado]
 
 ## Opções do jogo — orientação (visibilidade primeiro)
-- **Reflex:** Ativado (NVIDIA). Boost só com teste A/B. [fonte NVIDIA + validado]
-- **V-Sync:** desligado para menor atraso; com G-SYNC/FreeSync, V-Sync ligado + Reflex limita um pouco abaixo da taxa do monitor
-  com atraso só "ligeiramente maior" (guia NVIDIA antigo). [fonte]
+- **Reflex:** ligado (NVIDIA). "Ativado" x "Ativado + Boost": decidir por teste A/B no PC do usuário, nunca pelo PC de
+  referência. [fonte NVIDIA; modo = hipótese até medir]
+- **V-Sync:** sem G-SYNC/FreeSync, desligado (menor atraso). Com G-SYNC/FreeSync ligado, V-Sync + Reflex é recomendado pela
+  NVIDIA (e pela Valve no CS2): sem cortes, o Reflex limita um pouco abaixo da taxa do monitor (~225 em 240 Hz). Desligado dá
+  um pouco menos de atraso com cortes. É escolha do jogador — pergunte se o G-SYNC está ligado antes de propor. [fonte]
 - **Raw Input:** ligado (mira sem processamento do Windows). [consenso]
 - **Taxa de atualização do jogo** = a do monitor. [fonte]
 - **Escala de renderização 100%**, sem upscaler a 1080p para competitivo (clareza). Não reduzir para ganhar FPS (regra do produto).
